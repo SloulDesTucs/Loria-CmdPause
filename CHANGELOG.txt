@@ -1,0 +1,4 @@
+Patch notes
+=================================
+- The mod is now open source under the MIT License. 
+The source code is available on GitHub: https://github.com/SloulDesTucs/Loria-CmdPause
