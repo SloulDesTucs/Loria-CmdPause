@@ -8,6 +8,7 @@ $compiler = Join-Path $env:WINDIR 'Microsoft.NET\Framework\v4.0.30319\csc.exe'
 
 New-Item -ItemType Directory -Force $stage, $references | Out-Null
 Copy-Item -LiteralPath (Join-Path $root 'README.txt') -Destination $stage
+Copy-Item -LiteralPath (Join-Path $root 'LICENSE') -Destination $stage
 Copy-Item -LiteralPath (Join-Path $root 'support') -Destination $stage -Recurse -Force
 
 function Build-Reference($Assembly, $Source, [string[]]$Dependencies = @()) {
